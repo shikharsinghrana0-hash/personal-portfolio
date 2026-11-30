@@ -1,5 +1,8 @@
 # 01 — Personal Portfolio Website (Easy)
 
+- **Live Demo**: https://shikharsinghrana0-hash.github.io/personal-portfolio/
+- **Repository**: https://github.com/shikharsinghrana0-hash/personal-portfolio
+
 A clean, editorial personal portfolio built with semantic HTML5, modern CSS, and vanilla JavaScript—with zero build tools or external dependencies.
 
 ## Features
